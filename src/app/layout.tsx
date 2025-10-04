@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DominoPOS - Pizza Shop POS System",
+  title: "रसोई राजा - King of Kitchens POS System",
   description: "Production-ready Pizza Shop POS system with real-time kitchen display, inventory management, and multi-branch support",
 };
 

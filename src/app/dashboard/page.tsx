@@ -39,7 +39,7 @@ function DashboardContent() {
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden md:block">
                   <BreadcrumbLink href="/dashboard" className="text-heading font-bold text-rasta-gradient">
-                    🍕 DOMINOPOS
+                    🍕 रसोई राजा
                   </BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />
@@ -70,14 +70,14 @@ function DashboardContent() {
         </header>
         <div className="flex flex-1 flex-col gap-6 p-6 pt-6">
           {/* Welcome Section */}
-          <div className="text-center space-y-2 mb-6">
-            <h1 className="text-display text-5xl text-rasta-gradient">
-              🍕 DOMINOPOS
-            </h1>
-            <p className="text-heading text-xl text-muted-foreground">
-              Pizza Revolution Starts Here
-            </p>
-          </div>
+                  <div className="text-center space-y-2 mb-6">
+                    <h1 className="text-display text-5xl text-rasta-gradient">
+                      🍕 रसोई राजा
+                    </h1>
+                    <p className="text-heading text-xl text-muted-foreground">
+                      The King of Kitchens Reigns Here
+                    </p>
+                  </div>
 
           {/* Stats Cards */}
           <div className="grid auto-rows-min gap-6 md:grid-cols-3">

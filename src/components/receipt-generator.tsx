@@ -169,8 +169,8 @@ export function ReceiptGenerator({ order, onClose }: ReceiptGeneratorProps) {
         {/* Receipt Content */}
         <div ref={receiptRef} className="bg-white p-4 border-2 border-gray-200 rounded-lg font-mono text-sm">
           <div className="header">
-            <div className="logo">🍕 DOMINOPOS</div>
-            <div>Pizza Revolution</div>
+            <div className="logo">🍕 रसोई राजा</div>
+            <div>King of Kitchens</div>
             <div>123 Pizza Street</div>
             <div>City, State 12345</div>
             <div>Phone: (555) 123-PIZZA</div>

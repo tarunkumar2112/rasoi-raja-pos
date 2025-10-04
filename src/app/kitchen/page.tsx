@@ -154,7 +154,7 @@ function KitchenContent() {
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden md:block">
                   <BreadcrumbLink href="/dashboard" className="text-heading font-bold text-rasta-gradient">
-                    🍕 DOMINOPOS
+                    🍕 रसोई राजा
                   </BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />

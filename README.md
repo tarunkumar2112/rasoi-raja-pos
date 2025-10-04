@@ -1,6 +1,6 @@
-# DominoPOS - Pizza Shop POS System
+# रसोई राजा (Rasoi Raja) - King of Kitchens POS System
 
-A production-ready, mobile-responsive Pizza Shop POS system built with Next.js, TailwindCSS, shadcn/ui, and Supabase.
+A production-ready, mobile-responsive Pizza Shop POS system built with Next.js, TailwindCSS, shadcn/ui, and Supabase. "रसोई राजा" means "King of Kitchens" in Hindi, representing our commitment to culinary excellence.
 
 ## Features
 

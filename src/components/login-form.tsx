@@ -87,9 +87,9 @@ export function LoginForm({
       <Card className="card-rasta border-2 border-primary/20 shadow-rasta">
         <CardHeader className="text-center space-y-4">
           <div className="space-y-2">
-            <h1 className="text-display text-4xl text-rasta-gradient">
-              🍕 DOMINOPOS
-            </h1>
+                    <h1 className="text-display text-4xl text-rasta-gradient">
+                      🍕 रसोई राजा
+                    </h1>
             <div className="w-20 h-1 bg-rasta-gradient mx-auto rounded-full"></div>
           </div>
           <CardTitle className="text-heading text-2xl">
