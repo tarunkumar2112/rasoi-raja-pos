@@ -1,36 +1,203 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DominoPOS - Pizza Shop POS System
 
-## Getting Started
+A production-ready, mobile-responsive Pizza Shop POS system built with Next.js, TailwindCSS, shadcn/ui, and Supabase.
 
-First, run the development server:
+## Features
+
+- 🍕 **Complete POS System** - Order management, product selection, modifiers, split payments
+- 👨‍🍳 **Kitchen Display System (KDS)** - Real-time order tracking and preparation management
+- 📦 **Inventory Management** - Track ingredients, stock levels, and automatic deduction
+- 👥 **Customer CRM** - Customer profiles, loyalty points, and order history
+- 📊 **Reports & Analytics** - Sales reports, inventory reports, and data export
+- 🏪 **Multi-branch Support** - Manage multiple store locations
+- 🧾 **Receipt Generation** - Print thermal receipts and digital receipts
+- 📱 **Mobile Responsive** - Touch-friendly interface for tablets and mobile devices
+- ⚡ **Real-time Updates** - Live updates using Supabase Realtime
+
+## Tech Stack
+
+- **Frontend**: Next.js 15 (App Router), TypeScript, TailwindCSS
+- **UI Components**: shadcn/ui, Radix UI
+- **Backend**: Supabase (Auth, Postgres, Realtime, Storage)
+- **Database**: PostgreSQL with comprehensive schema
+- **Deployment**: Vercel-ready
+
+## Prerequisites
+
+- Node.js 18+ 
+- npm or yarn
+- Supabase account
+- Git
+
+## Quick Start
+
+### 1. Clone the Repository
+
+```bash
+git clone <repository-url>
+cd dominos-pos
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Set up Supabase
+
+1. Create a new project at [supabase.com](https://supabase.com)
+2. Go to Settings > API to get your project URL and anon key
+3. Go to Settings > Database to get your service role key
+
+### 4. Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+```bash
+cp env.local.example .env.local
+```
+
+Fill in your Supabase credentials:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+NEXT_PUBLIC_APP_NAME=DominoPOS
+```
+
+### 5. Database Setup
+
+1. Go to your Supabase project dashboard
+2. Navigate to SQL Editor
+3. Copy and paste the contents of `supabase/migrations/001_schema.sql`
+4. Run the SQL script to create all tables, functions, and seed data
+
+### 6. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Database Schema
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The system includes a comprehensive database schema with the following main tables:
 
-## Learn More
+- **User Management**: `profiles`, `branches`
+- **Product Management**: `products`, `categories`, `modifiers`, `modifier_options`
+- **Inventory**: `ingredients`, `inventory`, `inventory_transactions`
+- **Orders**: `orders`, `order_items`, `order_item_modifiers`
+- **Payments**: `payments`, `receipts`, `coupons`
+- **Kitchen**: `kitchen_orders`
+- **Customers**: `customers`
 
-To learn more about Next.js, take a look at the following resources:
+## User Roles
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The system supports role-based access control:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Admin**: Full system access
+- **Manager**: Branch management and reporting
+- **Cashier**: POS operations and order management
+- **Kitchen**: Kitchen display and order preparation
+- **Rider**: Delivery management
 
-## Deploy on Vercel
+## Key Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### POS System
+- Product selection with modifiers (size, crust, toppings)
+- Order management (dine-in, takeaway, delivery)
+- Split payments and coupon support
+- Real-time order tracking
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Kitchen Display System
+- Live order queue with priority management
+- Preparation time tracking
+- Order status updates
+- Kitchen staff assignment
+
+### Inventory Management
+- Ingredient tracking with automatic deduction
+- Low stock alerts
+- Stock adjustments and waste tracking
+- Supplier management
+
+### Customer Management
+- Customer profiles and contact information
+- Loyalty points system
+- Order history and preferences
+- Customer analytics
+
+### Reporting
+- Sales reports with filtering options
+- Inventory reports and alerts
+- Customer analytics
+- Data export (CSV, PDF)
+
+## Mobile Responsiveness
+
+The system is fully responsive and optimized for:
+- Desktop computers (full sidebar navigation)
+- Tablets (collapsible sidebar)
+- Mobile phones (bottom navigation)
+- Touch screens (minimum 44px touch targets)
+
+## Deployment
+
+### Deploy to Vercel
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Add environment variables in Vercel dashboard
+4. Deploy!
+
+### Environment Variables for Production
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_production_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_production_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_production_service_role_key
+NEXT_PUBLIC_APP_URL=https://your-domain.vercel.app
+NEXT_PUBLIC_APP_NAME=DominoPOS
+```
+
+## Testing
+
+Run the test suite:
+
+```bash
+npm test
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests if applicable
+5. Submit a pull request
+
+## License
+
+This project is licensed under the MIT License.
+
+## Support
+
+For support and questions, please open an issue in the GitHub repository.
+
+## Roadmap
+
+- [ ] Stripe payment integration
+- [ ] Advanced reporting dashboard
+- [ ] Mobile app (React Native)
+- [ ] Multi-language support
+- [ ] Advanced inventory forecasting
+- [ ] Integration with delivery platforms
+- [ ] Advanced analytics and AI insights
+
+---
+
+Built with ❤️ using Next.js, Supabase, and shadcn/ui
